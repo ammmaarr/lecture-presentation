@@ -1,0 +1,311 @@
+Slide # Title / Header Key bullet points /
+content
+1 Title Slide Talk title (e.g. “Intro to
+Web Development:
+Industry, Workflow &
+Mini-Project”), your
+name & affiliation,
+date, course name
+2 Agenda - Industry & Roles
+Overview - Web Dev
+Workflow - Mini-
+Project: Using a Public
+CRUD API - Q&A &
+Advice
+3 About the Speaker Brief background: your
+experience, what you
+do (frontend/backend/
+full-stack), why you
+teach this talk
+4 Why Web
+Development Matters
+(2025)
+Demand ↔ growth in
+web apps, ubiquity of
+web presence,
+importance in modern
+software ecosystems
+5 Current Trends in
+Web Dev
+Component-based UI,
+hybrid rendering /
+server components,
+TypeScript + strong
+typing, automation/CI,
+increasingly DevOps-
+aware roles
+6 What Employers
+Look For
+Problem-solving, clean
+code, testing & quality,
+tooling fluency (Git,
+build tools,
+deployment), ability to
+learn new stacks
+7 Frontend vs Backend
+vs Full-Stack —
+Overview
+Definitions: frontend,
+backend, full-stack;
+typical job
+responsibilities
+8 Frontend Developer
+— What You Do
+UI/UX implementation,
+responsiveness,
+accessibility, state
+management, API
+integration,
+vs Full-Stack —
+Overview
+8 Frontend Developer
+— What You Do
+9 Common Frontend
+Tech Stack
+10 Backend Developer
+— What You Do
+11 Common Backend
+Tech Stack
+12 Full-Stack Developer
+— Bridge & Context
+13 Typical Web
+Developer Workflow
+— Overview
+14 Stage 1:
+Requirements &
+Design
+15 Stage 2: Dev
+Environment Setup
+,
+backend, full-stack;
+typical job
+responsibilities
+UI/UX implementation,
+responsiveness,
+accessibility, state
+management, API
+integration,
+frameworks (React/
+Vue/…)
+HTML, CSS, JS/TS, UI
+frameworks, build
+tools, liking version
+control, package
+managers
+Business logic, data
+modeling, databases,
+authentication/
+authorization, APIs,
+scalability/
+infrastructure
+Node.js, Python, Java,
+SQL/NoSQL, REST/
+GraphQL, servers/
+cloud, testing,
+deployment
+Why full-stack exists:
+bridging frontend &
+backend, flexibility;
+“T-shaped” skill set;
+when full-stack is
+appropriate
+From idea →
+specification → design
+→ development →
+testing → deployment
+→ maintenance
+Gathering
+requirements, user
+stories, wireframes/
+mockups (Figma),
+design systems,
+accessibility, UX
+considerations
+Version control (Git),
+package managers
+(npm/pnpm/yarn),
+project structure, dev
+vs prod environment,
+15 Stage 2: Dev
+Environment Setup
+16 Stage 3: Frontend
+Implementation
+17 Stage 4: Backend +
+API Development
+18 Stage 5: Testing &
+QA
+19 Stage 6: Deployment
+& Monitoring
+20 Mini-Project:
+Overview
+21 Choosing a Public
+CRUD API
+22 Example APIs
+(candidates)
+p ( g ),
+design systems,
+accessibility, UX
+considerations
+Version control (Git),
+package managers
+(npm/pnpm/yarn),
+project structure, dev
+vs prod environment,
+configs
+Component-driven UI,
+routing, data fetching,
+handling loading/
+errors, state
+management, styling/
+layout
+Designing API
+endpoints, data
+modeling, CRUD
+endpoints, security
+(auth), error handling,
+data validation
+Unit tests, integration
+tests, frontend +
+backend testing,
+manual QA, edge
+cases, error handling
+Hosting: cloud or
+serverless, CI/CD
+pipelines, environment
+variables, logging/
+monitoring,
+deployments
+Goals & scope:
+consume a public
+CRUD API for a small
+web app, frontend +
+backend (or frontend-
+only if API includes full
+CRUD)
+Criteria: free / no auth
+required or easy
+signup, supports GET/
+POST/PUT/DELETE,
+returns JSON, CORS-
+enabled or proxy
+available — suggest a
+few example APIs
+e.g. a dummy REST
+API service (explain
+pp,
+backend (or frontend-
+only if API includes full
+CRUD)
+21 Choosing a Public
+CRUD API
+Criteria: free / no auth
+required or easy
+signup, supports GET/
+POST/PUT/DELETE,
+returns JSON, CORS-
+enabled or proxy
+available — suggest a
+few example APIs
+22 Example APIs
+(candidates)
+e.g. a dummy REST
+API service (explain
+you need to pick one),
+maybe a free
+placeholder JSON-
+CRUD API, or an open
+user management API
+for dev/test
+23 Mini-Project Tech
+Stack (Suggested)
+Frontend: React (or
+vanilla JS) Backend:
+simple Express.js API
+(if needed) HTTP &
+fetch / axios for API
+calls State
+management, basic
+styling
+24 Mini-Project: Step-
+by-Step Plan
+1. Scaffold project 2.
+Connect to API — GET
+and show list 3. Add
+ability to CREATE
+(POST) 4. Add ability
+to UPDATE (PUT/
+PATCH) 5. Add ability
+to DELETE 6. Bonus:
+simple UI
+enhancements (forms,
+validation, loading
+states)
+25 Demonstration /
+Starter Code
+(Optional)
+Show a minimal
+example skeleton if
+you prepared — folder
+structure, sample
+fetch code
+26 Tips & Best Practices Clean code, error
+handling, user
+feedback, modular
+design, separating
+concerns (UI vs data),
+i t l
+p
+(Optional)
+you prepared — folder
+structure, sample
+fetch code
+26 Tips & Best Practices Clean code, error
+handling, user
+feedback, modular
+design, separating
+concerns (UI vs data),
+version control
+practices
+27 How to Build a
+Portfolio (for
+Students)
+Keep small projects,
+document them, host
+on GitHub, deployed
+demo, README +
+instructions, show
+which APIs used
+28 What Hiring
+Managers Expect
+from Junior Devs
+Solid fundamentals,
+willingness to learn,
+clarity in code,
+teamwork, basic
+testing, good
+communication
+29 Resources for
+Learning & Practicing
+More
+Free docs, tutorials,
+blogs, open-source
+contribution, public
+APIs, coding
+challenges,
+community, reading
+about tools
+30 Q&A / Discussion /
+Next Steps
+Encourage questions,
+discuss ideas for final
+projects, recommend
+follow-up topics (state
+management, security,
+testing, deployment)
+31 Thank You / Contact
+Slide
+Your contact email/
+GitHub (if applicable),
+invitation to connect,
+optionally further
+reading links
